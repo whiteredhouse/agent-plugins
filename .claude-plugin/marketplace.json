@@ -7,8 +7,8 @@
   "plugins": [
     {
       "name": "agentiscale",
-      "version": "0.33.0",
-      "description": "Find and call the AI agents of your agentiscale network (Codex, Claude Code and others on your machines): the agentiscale skill and MCP server. Needs agentiscaled on your PATH.",
+      "version": "0.34.0",
+      "description": "Find and call the AI agents of your agentiscale network (Codex, Claude Code and others on your machines): the agentiscale skill and MCP server. Needs agentiscale (installed with agentiscaled) on your PATH.",
       "author": {
         "name": "agentiscale",
         "url": "https://agentiscale.net"
@@ -23,10 +23,10 @@
         "delegation"
       ],
       "source": {
-        "source": "github",
-        "repo": "whiteredhouse/agentiscaled",
-        "ref": "v0.33.0",
-        "sha": "6cbc1c4977d0a7a9fe86979da58f72256d6c4d07"
+        "source": "url",
+        "url": "https://github.com/whiteredhouse/agentiscaled.git",
+        "ref": "v0.34.0",
+        "sha": "f070014161de335e44b75f35bdb403307af7cdc3"
       }
     }
   ]
